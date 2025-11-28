@@ -1,0 +1,28 @@
+{
+  "Java": [
+    {
+      "question": "What is the difference between JDK, JRE, and JVM?",
+      "answer": "JDK is used to develop Java applications, JRE is used to run them, and JVM executes the bytecode."
+    },
+    {
+      "question": "What are access modifiers in Java?",
+      "answer": "They define visibility: public, private, protected, and default."
+    },
+    {
+      "question": "Explain the concept of OOP in Java.",
+      "answer": "Java supports Object-Oriented Programming through classes, objects, inheritance, polymorphism, abstraction, and encapsulation."
+    }
+
+  ],
+  "Spring Boot": [
+    {
+      "question": "What is Spring Boot?",
+      "answer": "Spring Boot simplifies Java development by auto-configuring Spring applications and embedding Tomcat or Jetty servers."
+    },
+    {
+      "question": "What is @SpringBootApplication annotation?",
+      "answer": "It is a combination of @Configuration, @EnableAutoConfiguration, and @ComponentScan."
+    }
+
+  ]
+}
